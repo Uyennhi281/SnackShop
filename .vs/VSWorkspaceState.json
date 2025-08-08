@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\SnackShop",
+    "\\SnackShop\\Models",
+    "\\SnackShop\\wwwroot",
+    "\\SnackShop\\wwwroot\\css",
+    "\\SnackShop\\wwwroot\\js",
+    "\\SnackShop\\wwwroot\\lib",
+    "\\SnackShop\\wwwroot\\lib\\bootstrap",
+    "\\SnackShop\\wwwroot\\lib\\jquery",
+    "\\SnackShop\\wwwroot\\lib\\jquery-validation"
+  ],
+  "SelectedNode": "\\SnackShop\\Models\\DbContent.cs",
+  "PreviewInSolutionExplorer": false
+}
